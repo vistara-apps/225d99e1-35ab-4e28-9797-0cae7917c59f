@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "RemixRight",
+    "subtitle": "Built with Zara",
+    "description": "RemixRight is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://225d99e135ab4e2897970cae7917c59f-c2xz.vercel.app",
+    "splashImageUrl": "https://225d99e135ab4e2897970cae7917c59f-c2xz.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://225d99e135ab4e2897970cae7917c59f-c2xz.vercel.app/image.png",
+    "tagline": "RemixRight",
+    "screenshotUrls": [
+      "https://225d99e135ab4e2897970cae7917c59f-c2xz.vercel.app/screenshot.png",
+      "https://225d99e135ab4e2897970cae7917c59f-c2xz.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://225d99e135ab4e2897970cae7917c59f-c2xz.vercel.app/api/webhook"
+  }
+}
