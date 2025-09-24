@@ -1,15 +1,15 @@
 'use client';
 
 import { useState } from 'react';
-import { useMiniKit } from '@coinbase/minikit';
+import { useOnchainKit } from '@coinbase/onchainkit';
 
 export function UserProfile() {
-  const { context } = useMiniKit();
+  const onchainKit = useOnchainKit();
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
-  const user = context?.user;
-  const displayName = user?.displayName || 'Chef';
-  const avatar = user?.pfpUrl;
+  // For now, use mock data since MiniKit context is not available
+  const displayName = 'Chef';
+  const avatar = null;
 
   return (
     <div className="relative">
